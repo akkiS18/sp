@@ -6,7 +6,7 @@ body:has(.ds-store)::before { display: none; }
 .ds-store ::selection { background: #b8e8cf; color: var(--ink); }
 .ds-store a { color: var(--deep); }
 .ds-store a:hover { color: #04503a; }
-.ds-store :is(a, input, [tabindex]):focus-visible { outline: 3px solid #7fd3ae; outline-offset: 2px; }
+.ds-store :is(a, [tabindex]):focus-visible { outline: 3px solid #7fd3ae; outline-offset: 2px; }
 .ds-wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 .ds-store h2 { font-size: 28px; line-height: 1.2; font-weight: 800; letter-spacing: -0.02em; }
 .ds-sub { font-size: 15px; color: var(--soft); margin-top: 4px; }
