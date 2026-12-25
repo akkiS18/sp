@@ -91,6 +91,7 @@ export default function StoreHome({ apps }: { apps: StoreApp[] }) {
             </section>
             <section id="kompyuter">
               <h2>Kompyuter uchun</h2>
+              <p className="ds-sub">Windows “noma’lum nashriyotchi” deb ogohlantirsa: “Batafsil”, keyin “Baribir ishga tushirish”ni bosing.</p>
               <div className="ds-list">{apps.filter((a) => a.windows).map((a) => <Row key={a.key} app={a} />)}</div>
             </section>
             <section className="ds-about">
